@@ -46,7 +46,7 @@ Add the following step to your workflow `.yaml` file. This basic configuration u
 
 ```yaml
 - name: Run Maestro Cloud
-  uses: mobile-dev-inc/action-maestro-cloud@v2.0.2
+  uses: mobile-dev-inc/action-maestro-cloud@v4
   with:
     api-key: ${{ secrets.MAESTRO_API_KEY }}
     project-id: ${{ secrets.MAESTRO_PROJECT_ID }}
@@ -76,7 +76,7 @@ jobs:
           java-version: 11
           distribution: 'temurin'
       - run: ./gradlew assembleDebug
-      - uses: mobile-dev-inc/action-maestro-cloud@v2.0.2
+      - uses: mobile-dev-inc/action-maestro-cloud@v4
         with:
           api-key: ${{ secrets.MAESTRO_API_KEY }}
           project-id: ${{ secrets.MAESTRO_PROJECT_ID }}
@@ -121,7 +121,7 @@ Below are all available inputs for the `mobile-dev-inc/action-maestro-cloud` act
 | `mapping-file`  | Path to ProGuard map (Android) or dSYM (iOS).                                              | `./MyApp.dSYM`             |
 
 {% hint style="warning" %}
-The `android-api-level` and `ios-version` inputs are **deprecated** in favor of `device-os`. Existing workflows that set them continue to work but emit a deprecation warning. Migrate to `device-os` (e.g. `device-os: android-34` or `device-os: iOS-26-2`) when convenient.
+The `android-api-level` and `ios-version` inputs were removed in v4. Use `device-os` instead (e.g. `device-os: android-34` or `device-os: iOS-26-2`). v4 also renames the pull request check; see [Pull request integration](../pull-request-integration.md#check-name-and-required-checks).
 {% endhint %}
 
 {% hint style="info" %}

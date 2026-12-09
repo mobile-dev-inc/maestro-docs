@@ -103,5 +103,19 @@ Once configured, open a pull request. The Maestro Cloud status check appears in 
 {% endstep %}
 {% endstepper %}
 
+## Check name and required checks
+
+Maestro Cloud posts one check per app and platform, named `Maestro - <app id> (<PLATFORM>)`, for example `Maestro - com.example.app (ANDROID)`. To block merges when Flows fail, add it as a required status check in your branch protection rule or ruleset. GitHub only lists a check after it has run once on the repository.
+
+{% hint style="warning" %}
+**The check used to be named `Robin - <app id> (<PLATFORM>)`.** Uploads from `mobile-dev-inc/action-maestro-cloud@v4` get the new name. All other uploads switch on January 15, 2027.
+
+If your branch protection requires the old name, update it:
+
+1. Remove `Robin - …` from the required checks.
+2. Upgrade to `@v4` and merge that PR.
+3. Once `Maestro - …` has run on a PR, add it as a required check.
+{% endhint %}
+
 
 
