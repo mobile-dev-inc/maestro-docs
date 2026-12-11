@@ -115,6 +115,8 @@ If your branch protection requires the old name, update it:
 1. Remove `Robin - …` from the required checks.
 2. Upgrade to `@v4` and merge that PR.
 3. Once `Maestro - …` has run on a PR, add it as a required check.
+
+**Not using the GitHub Action?** Your check switches on January 15, 2027. Before then, remove `Robin - …` from the required checks, then add `Maestro - …` once it has run on a PR.
 {% endhint %}
 
 
