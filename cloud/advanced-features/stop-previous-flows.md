@@ -61,7 +61,7 @@ The official `mobile-dev-inc/action-maestro-cloud` action detects the branch aut
 To override the detected value, set the `branch` input explicitly:
 
 ```yaml
-- uses: mobile-dev-inc/action-maestro-cloud@v2.0.2
+- uses: mobile-dev-inc/action-maestro-cloud@v4
   with:
     api-key: ${{ secrets.MAESTRO_API_KEY }}
     project-id: ${{ secrets.MAESTRO_PROJECT_ID }}
