@@ -60,7 +60,7 @@ maestro test --format junit --output build/report.xml ./e2e
 
 #### **HTML reports**
 
-HTML reports provide a human-readable summary, including screenshots of failed steps. Similar to JUnit, use the `--output` flag to define a specific destination.
+HTML reports provide a human-readable summary of the run. Similar to JUnit, use the `--output` flag to define a specific destination. They don't include screenshots: in a local run, the screenshot of a failed step is saved in the Flow's [artifact folder](#whats-inside-the-artifact-folder).
 
 For simple reports, use the `html` format. There's a more detailed report available with `html-detailed` that includes steps.
 
