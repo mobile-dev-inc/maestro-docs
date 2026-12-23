@@ -32,6 +32,7 @@ Supercharge your local development and CI/CD pipelines with these community-buil
 * [Fastlane Plugin](https://github.com/inf2381/fastlane-plugin-maestro): Automate flow execution directly from your Fastlane lanes.
 * [Slack Test Results](https://github.com/brett-james-rocketlab/maestro-test-results-to-slack): Automatically parse results and post status updates to your Slack channels.
 * [Qase](https://developers.qase.io/docs/qase-cli#upload-test-results): Upload Maestro run results (debug output plus optional JUnit report) to Qase test management with the qasectl CLI, linking flows to test cases.
+* [Qualflare](https://docs.qualflare.com/docs/reporters/maestro): Upload Maestro run results (a step per command, with screenshots of failed steps) to Qualflare test management with the open-source qualflare-maestro reporter and the qf CLI.
 
 ### Explore more
 
