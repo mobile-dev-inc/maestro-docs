@@ -21,5 +21,5 @@ These IP addresses are used by Maestro Cloud to connect to your services:
 * 34.83.16.33
 
 {% hint style="info" %}
-These IP addresses are static, but Maestro reserves the right to add more in the future. 216.126.46.194 is used by a new device region; add it alongside the others so tests keep working when they run there. To be notified of future changes, contact Maestro support to join the mailing list.
+These IP addresses are static, but Maestro reserves the right to add more in the future. To be notified of future changes, contact Maestro support to join the mailing list.
 {% endhint %}
