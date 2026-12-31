@@ -33,6 +33,10 @@ Supercharge your local development and CI/CD pipelines with these community-buil
 * [Slack Test Results](https://github.com/brett-james-rocketlab/maestro-test-results-to-slack): Automatically parse results and post status updates to your Slack channels.
 * [Qase](https://developers.qase.io/docs/qase-cli#upload-test-results): Upload Maestro run results (debug output plus optional JUnit report) to Qase test management with the qasectl CLI, linking flows to test cases.
 
+#### **Recording**
+
+* [TapCap](https://tapcap.dev): Open-source Mac app that records a flow on an iOS simulator or Android emulator and shows every tap, swipe, and long press in the video, with customizable effects.
+
 ### Explore more
 
 Check out additional materials created by the community.
