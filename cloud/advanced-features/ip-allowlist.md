@@ -15,6 +15,7 @@ If your network requires external services to be on an allowlist to permit acces
 These IP addresses are used by Maestro Cloud to connect to your services:
 
 * 207.254.42.234
+* 216.126.46.194
 * 34.127.79.8
 * 35.247.62.137
 * 34.83.16.33
