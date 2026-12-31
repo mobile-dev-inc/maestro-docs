@@ -20,3 +20,5 @@ We automatically retry a failed run when we detect that:
 ### Infrastructure-triggered retries
 
 Operating systems are complex, and our device hosts have a virtual device operating system running on top. We're regularly improving device behaviours, but sometimes hiccups occur on a machine or on a network. When this happens and we detect that it was probably infrastructural, we automatically retry your test on a different machine.
+
+The retry keeps the same test ID, and `MAESTRO_CLOUD_ATTEMPT` increases. See [Maestro Cloud parameters](https://app.gitbook.com/s/mS3lsb9jRwfRHqddeRXG/flow-control-and-logic/parameters-and-constants#maestro-cloud-parameters) to use these values in your flow.

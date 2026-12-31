@@ -140,6 +140,24 @@ Maestro provides a set of built-in parameters that are available in all flows.
 | `MAESTRO_SHARD_ID`    | Identifies the shard this test is running on. Starts counting at 1, and defaults to 1 when not using [sharding](specify-and-start-devices.md). |
 | `MAESTRO_SHARD_INDEX` | Identifies the shard this test is running on. Starts counting at 0, and defaults to 0 when not using [sharding](specify-and-start-devices.md). |
 
+#### Maestro Cloud parameters
+
+These parameters are set automatically when a flow runs on Maestro Cloud. Use them to link data your flow creates, such as test accounts or backend logs, to a specific run.
+
+| Parameter                 | Description                                                                                                                                                                                                                      |
+| ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `MAESTRO_CLOUD_UPLOAD_ID` | The ID of the upload this flow belongs to (e.g., `mupload_...`). All flows in the same upload share it.                                                                                                                          |
+| `MAESTRO_CLOUD_TEST_ID`   | The ID of this test run (e.g., `run_...`). A [smart retry](https://app.gitbook.com/s/ky7LkNoLfvcORtXOzzBs/advanced-features/automatic-retries) gets a new one.                                                                    |
+| `MAESTRO_CLOUD_ATTEMPT`   | The attempt number for this test run. It increases when Maestro Cloud retries the run after an infrastructure problem. The first attempt your flow sees may not be `1`.                                                          |
+
+To get a value that is unique to each execution, combine the test ID and the attempt:
+
+```yaml
+- inputText: ${MAESTRO_CLOUD_TEST_ID + '_' + MAESTRO_CLOUD_ATTEMPT}
+```
+
+On Maestro Cloud, these values override any you pass with `-e` under the same names. They aren't set on local runs, so pass your own with `-e` or use a default, such as `${MAESTRO_CLOUD_TEST_ID || 'local'}`.
+
 ### Next steps
 
 To continue learning how to create Flows, check the following pages:
