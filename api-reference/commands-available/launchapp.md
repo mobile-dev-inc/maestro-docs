@@ -6,6 +6,10 @@ description: Launch an app with optional permission configuration and clear stat
 
 Launches an application on the target device (Android, iOS, or Web). By default, this command stops the running app before launching it again.
 
+{% hint style="warning" %}
+**Android:** `launchApp` stops the app before launching it unless `stopApp: false` is set. On Android that stop runs `am force-stop`, which puts the app in the stopped state and cancels its alarms, WorkManager jobs, push notifications, and broadcast receivers until the app is launched again. Use `stopApp: false` when that scheduled work must survive.
+{% endhint %}
+
 ### Parameters
 
 The `launchApp` command accepts the following parameters in a map:
